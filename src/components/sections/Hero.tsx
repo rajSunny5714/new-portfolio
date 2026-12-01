@@ -55,7 +55,7 @@ const Hero = () => {
               <span className="bg-custom-green px-1 border border-black mr-2">
                 [STATUS]
               </span>
-              FullStack Java Developer & Aspiring IAM Engineer
+              Developer & Aspiring SDE
             </div>
 
             <div>
@@ -70,7 +70,7 @@ const Hero = () => {
           <div className="w-full flex flex-col gap-3 mt-6">
 
             <a
-              href="https://drive.google.com/file/d/1e4G2vyzl0UJ1BHmk5kqMPfqOxz0Ov9IF/view"
+              href="https://drive.google.com/file/d/1DpTbCfuKCkv9cqfUakyPRr00A7iaQ33s/view"
               download
               className="bg-custom-green w-full py-3 rounded-xl border-2 border-black font-bold shadow-neo-sm hover:translate-y-1 hover:shadow-none transition-all flex items-center justify-center gap-2"
             >
@@ -109,7 +109,7 @@ const Hero = () => {
               <span className="font-bold bg-white px-1 border border-black">
                 Java Full Stack Developer
               </span>{' '}
-              with 1.7+ years of experience at TCS, working as a Programmer. I build scalable backend applications and also contributing to API integration, performance optimization, production support, and Agile software development.
+              with nearly 2+ years of experience at TCS, working as a Programmer. I build scalable backend applications and also contributing to API integration, performance optimization, production support, and Agile software development.
             </p>
 
             <p className="text-lg font-medium leading-relaxed mb-4">
