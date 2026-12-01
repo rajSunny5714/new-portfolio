@@ -65,7 +65,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
           
               {/* LeetCode */}
               <a
-                href="https://leetcode.com/u/rajSunny5714"
+                href="https://leetcode.com/u/rjSunny1309"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LeetCode"
@@ -101,7 +101,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
           
               {/* X */}
               <a
-                href="https://x.com/sunnyraj_21"
+                href="https://x.com/rj_sunnyyy"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="X"
