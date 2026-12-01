@@ -77,7 +77,7 @@ const MiniTerminal = () => {
             'FullStack Java Developer, Programmer @ TCS | MCA Student'
           );
           addLine(
-            'Software Engineer'
+            'Developer'
           );
           break;
 
@@ -152,7 +152,7 @@ const MiniTerminal = () => {
             'LinkedIn: linkedin.com/in/sunny-raj-299401273'
           );
           addLine(
-            'LeetCode: leetcode.com/u/rajSunny5714'
+            'LeetCode: leetcode.com/u/rjSunny1309'
           );
           break;
 
