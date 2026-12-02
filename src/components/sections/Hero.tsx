@@ -70,7 +70,7 @@ const Hero = () => {
           <div className="w-full flex flex-col gap-3 mt-6">
 
             <a
-              href="https://drive.google.com/file/d/1fxoI_Tfkz36xfH00pWdDu_mi1FucTcR6/view"
+              href="https://drive.google.com/file/d/1gJVIkJUcXVHkul7y7MjtKd7KJg5ANM4s/view"
               download
               className="bg-custom-green w-full py-3 rounded-xl border-2 border-black font-bold shadow-neo-sm hover:translate-y-1 hover:shadow-none transition-all flex items-center justify-center gap-2"
             >
