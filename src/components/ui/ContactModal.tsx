@@ -71,7 +71,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
                 aria-label="Codolio"
                 className="flex flex-col items-center gap-1 p-3 bg-gray-100 border-2 border-black rounded-xl hover:scale-105 hover:shadow-neo-sm transition-all"
               >
-                <SiX size={25} />
+                <FaCode size={25} />
                 <span className="text-sm">Codolio</span>
               </a>
           
