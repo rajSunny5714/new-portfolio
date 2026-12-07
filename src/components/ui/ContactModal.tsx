@@ -74,7 +74,25 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
                 <FaCode size={25} />
                 <span className="text-sm">Codolio</span>
               </a>
-          
+
+              {/* Codolio */}
+<a
+  href="https://codolio.com/profile/rajSunny5714"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Codolio"
+  className="flex flex-col items-center gap-1 p-3 bg-gray-100 border-2 border-black rounded-xl hover:scale-105 hover:shadow-neo-sm transition-all"
+>
+  <img
+    src="https://codolio.com/favicon.ico"
+    alt="Codolio"
+    width={25}
+    height={25}
+    className="object-contain"
+  />
+  <span className="text-sm">Codolio</span>
+</a>
+              
               {/* LeetCode */}
               <a
                 href="https://leetcode.com/u/rjSunny1309"
