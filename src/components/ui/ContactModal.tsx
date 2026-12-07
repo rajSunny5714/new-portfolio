@@ -1,6 +1,7 @@
 import React from 'react';
 import { FaGithub, FaLinkedin, FaEnvelope, FaCode, FaTimes, FaPhone } from 'react-icons/fa';
 import { SiLeetcode, SiCodingninjas, SiHackerrank, SiX } from "react-icons/si";
+import { Code2 } from "lucide-react";
 interface ContactModalProps {
   isOpen: boolean;
   onClose: () => void;
@@ -61,6 +62,18 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
               >
                 <FaLinkedin size={25} />
                 <span className="text-sm">LinkedIn</span>
+              </a>
+
+              {/* Codolio */}
+              <a
+                href="https://codolio.com/profile/rajSunny5714"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Codolio"
+                className="flex flex-col items-center gap-1 p-3 bg-gray-100 border-2 border-black rounded-xl hover:scale-105 hover:shadow-neo-sm transition-all"
+              >
+                <SiX size={25} />
+                <span className="text-sm">Codolio</span>
               </a>
           
               {/* LeetCode */}
