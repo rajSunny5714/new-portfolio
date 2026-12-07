@@ -1,7 +1,6 @@
 import React from 'react';
 import { FaGithub, FaLinkedin, FaEnvelope, FaCode, FaTimes, FaPhone } from 'react-icons/fa';
 import { SiLeetcode, SiCodingninjas, SiHackerrank, SiX } from "react-icons/si";
-import { Code2 } from "lucide-react";
 interface ContactModalProps {
   isOpen: boolean;
   onClose: () => void;
