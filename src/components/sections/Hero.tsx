@@ -48,7 +48,7 @@ const Hero = () => {
               <span className="bg-custom-yellow px-1 border border-black mr-2">
                 [LOCATION]
               </span>
-              Noida, Uttar Pradesh, India
+              India
             </div>
 
             <div>
@@ -117,7 +117,7 @@ const Hero = () => {
               <span className="font-bold bg-white px-1 border border-black">
                 Java, Spring Boot, REST APIs, SQL, Python & Application Security
               </span>{' '}
-              along with IAM concepts including JWT, OAuth 2.0, SAML, RBAC, SSO, and MFA.
+              along with AI and Microservices.
             </p>
 
             <p className="text-lg font-medium leading-relaxed mb-4">
