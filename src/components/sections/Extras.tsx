@@ -43,7 +43,7 @@ const Extras = () => {
                 </h3>
 
                 <p className="font-medium text-sm mt-2 leading-relaxed">
-                  Solved 375+ DSA problems on LeetCode.
+                  Solved 400+ DSA problems on LeetCode.
                 </p>
               </div>
             </div>
@@ -124,6 +124,9 @@ const Extras = () => {
 
           <div className="bg-custom-pink border-2 border-black rounded-xl p-4 font-bold">
             Full Stack Java Development — Udemy
+          </div>
+           <div className="bg-custom-pink border-2 border-black rounded-xl p-4 font-bold">
+            Java 8+ Essential Trainning: Syntax and Structure — Linkedin
           </div>
         </div>
       </div>
