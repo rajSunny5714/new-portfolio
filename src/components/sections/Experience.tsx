@@ -61,10 +61,10 @@ const Experience = () => {
     {
       company: 'Tata Consultancy Services (TCS)',
       color: 'bg-custom-yellow',
-      duration: 'Jan 2025 - Present',
+      duration: 'Jan 2025 - Dec 2026',
       roles: [
         {
-          role: 'Programmer -- Backend Software Engineer',
+          role: 'Programmer -- FullStack Developer',
           location: 'Noida, Uttar Pradesh, India',
           points: [
             'Designed and developed 20+ scalable REST APIs for product management, inventory, order processing, and secure payment workflows using Java, Spring Boot, and SQL.',
